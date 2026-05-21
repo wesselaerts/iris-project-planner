@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Blush background (matcht app bg #FBEEF0) -->
+  <rect width="512" height="512" fill="#FBEEF0"/>
+
+  <!-- Hairline border -->
+  <rect x="0.5" y="0.5" width="511" height="511" fill="none" stroke="#EBD9DF" stroke-width="1"/>
+
+  <!-- Heel zachte halo — bijna onzichtbaar, geeft ruimte -->
+  <circle cx="256" cy="256" r="206" fill="#FDF2F6"/>
+
+  <!-- Buitenring — accent-soft, het pastel-roze omhulsel -->
+  <circle cx="256" cy="256" r="168" fill="#F8E4ED"/>
+
+  <!-- Hoofd-rondje — dusty rose, "het rondje" -->
+  <circle cx="256" cy="256" r="118" fill="#C7568C"/>
+
+  <!-- Klein donker-roze accent-rondje rechtsonder — secundair object -->
+  <circle cx="402" cy="384" r="28" fill="#A03D6E"/>
+</svg>
